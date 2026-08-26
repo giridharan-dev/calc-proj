@@ -17,6 +17,12 @@ jobs:
       - name: Build Docker image
         run: docker build -t calculator-app .
 
+      - name: Docker login
+        uses: docker/login-action@v4
+        with:
+          username: ${{vars.DOCKER_USER_NAME}}
+          password: ${{secrets.DOCKER_PASSWORD}}
+
       - name: Run container
         run: |
           docker run -d -p 8080:80 --name calculator-container calculator-app
