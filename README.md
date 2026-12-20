@@ -3,8 +3,10 @@
 A simple web calculator that is containerised with Docker and automatically
 deployed to an AWS EC2 server by a GitHub Actions pipeline every time I push to `main`.
 
-**Live demo:** http://3.88.179.149:5000 *(available while the EC2 server is running)*
+**Live demo:** http://100.53.113.163:5000 *(available while the EC2 server is running)*
 
+![Calculator](screenshots/calculator.png)
+*Screenshot taken from the EC2 deployment. The IP changes when the instance is restarted.*
 
 ## Tech stack
 
