@@ -13,6 +13,14 @@ function deleteLast() {
 }
 
 function calculate() {
+    if (display.value === "") return;
+
+    // Only allow numbers and basic operators before evaluating
+    if (!/^[0-9+\-*/%.\s]+$/.test(display.value)) {
+        display.value = "Error";
+        return;
+    }
+
     try {
         display.value = eval(display.value);
     } catch (error) {
