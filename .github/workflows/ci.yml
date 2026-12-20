@@ -40,9 +40,9 @@ jobs:
         uses: appleboy/ssh-action@v1
         with:
           host: ${{ secrets.EC2_HOST }}
-          username: ec2-user
+          username: ubuntu
           key: ${{ secrets.EC2_SSH_KEY }}
           script: |
-            docker pull ${{ vars.DOCKER_USER_NAME }}/calculator-app:latest
+            docker pull travisbickle24/calculator-app:latest
             docker rm -f calculator || true
-            docker run -d --name calculator -p 80:80 --restart unless-stopped ${{ vars.DOCKER_USER_NAME }}/calculator-app:latest
+            docker run -d --name calculator -p 80:80 --restart unless-stopped travisbickle24/calculator-app:latest
