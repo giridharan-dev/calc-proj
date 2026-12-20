@@ -20,6 +20,7 @@ HTML, CSS, JavaScript, Docker, Nginx, GitHub Actions, Docker Hub, AWS EC2 (Ubunt
 4. If the test passes, the image is pushed to Docker Hub.
 5. The pipeline connects to the EC2 server over SSH, pulls the new image, and restarts the container on port 5000.
 
+![Pipeline](screenshots/pipeline.png)
 
 ## Project structure
 
